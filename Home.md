@@ -3,4 +3,4 @@
 
 ![architecture](https://github.com/electrolyteJ/spacecraft-android/blob/master/art/architecture.png)
 
-Android技术已经走过了十多年了，从技术的增长期到技术的爆炸期，以及现在的稳定期，大量的技术变化带来了效率与性能的提高。在这个项目中，我们会讨论如今Android项目的工程化这个主题。
+Android技术已经走过了十多年了，从技术的增长期到技术的爆炸期，以及现在的稳定期，大量的技术变化带来了效率与性能的提高。在这个项目中，我们会讨论如今Android项目的工程化这个主题，拆分下来分为：模块演进、devops、apm
